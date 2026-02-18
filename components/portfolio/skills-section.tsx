@@ -292,14 +292,14 @@ export function SkillsSection() {
         >
           <div className="flex-1 text-center sm:text-left">
             <h4 className="text-lg font-bold text-foreground mb-1">
-              Baixe meu currículo completo
+              Currículo
             </h4>
             <p className="font-mono text-[11px] text-muted-foreground tracking-wider">
-              Todas as minhas experiências, habilidades e formação em um documento
+              Confira meu currículo em PDF
             </p>
           </div>
           <a
-            href="/AndrieleSoaresMelo.pdf"
+            href="/pdfs/curriculo.pdf"
             download
             className="group flex items-center gap-3 px-8 py-4 bg-primary text-primary-foreground font-mono text-xs uppercase tracking-widest hover:bg-primary/90 transition-colors shrink-0"
           >
