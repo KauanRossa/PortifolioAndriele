@@ -1,0 +1,7 @@
+# Dependencies
+node_modules/
+
+# Build & environment
+.next/
+.env*.local
+.DS_Store
