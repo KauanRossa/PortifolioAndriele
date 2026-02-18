@@ -8,13 +8,13 @@ const contactInfo = [
     icon: Mail,
     label: "Email",
     value: "andrielsoaresmelo@email.com",
-    href: "mailto:andrielsoaresmelo@email.com",
+    href: "mailto:andrielsoaresmelo@email.com?subject=Contato%20via%20Curr%C3%ADculo&body=Ol%C3%A1%20Andriele%2C%20vim%20pelo%20seu%20curr%C3%ADculo%20e%20gostaria%20de%20conversar!",
   },
   {
     icon: Phone,
-    label: "Telefone",
+    label: "WhatsApp",
     value: "(48) 99658-2742",
-    href: "tel:+5548996582742",
+    href: "https://wa.me/5548996582742?text=Ol%C3%A1%2C%20vim%20pelo%20seu%20curr%C3%ADculo%20e%20gostaria%20de%20conversar!",
   },
   {
     icon: MapPin,
