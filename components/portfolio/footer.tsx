@@ -31,12 +31,12 @@ export function Footer() {
         <div className="mt-6 pt-6 border-t border-border/50 text-center">
           <p className="font-mono text-[10px] text-muted-foreground tracking-wider">
             <a
-              href="https://www.linkedin.com/in/kauan-paiano-rossa-845802269/"
+              href="https://velo-code.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:underline"
             >
-              Desenvolvido por Kauan Paiano Rossa
+              Desenvolvido por Velo Coding
             </a>
           </p>
         </div>
