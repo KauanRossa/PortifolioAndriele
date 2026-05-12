@@ -38,7 +38,7 @@ function getExperiences() {
       location: "Criciúma, SC",
       description:
         "Projetos hidrossanitários, instalações elétricas, estabilidade, desenho técnico, AutoCAD e SketchUp.",
-      tags: ["Projeto", "Urbanismo", "História", "Representação Gráfica", "AutoCAD", "SketchUp", "Projeto Arquitetônico"],
+      tags: ["Projeto", "Representação Gráfica", "AutoCAD", "SketchUp", "Projeto Arquitetônico"],
     },
     {
       type: "education",

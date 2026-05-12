@@ -3,6 +3,17 @@
 import { useEffect, useRef, useState } from "react"
 import { Ruler, Compass, PenTool, Building2 } from "lucide-react"
 
+function getAge(): number {
+  const birthDate = new Date(2006, 3, 14) // 14 de abril de 2006
+  const today = new Date()
+  let age = today.getFullYear() - birthDate.getFullYear()
+  const hasBirthdayPassed =
+    today.getMonth() > birthDate.getMonth() ||
+    (today.getMonth() === birthDate.getMonth() && today.getDate() >= birthDate.getDate())
+  if (!hasBirthdayPassed) age--
+  return age
+}
+
 function getCurrentPhase(): number {
   const now = new Date()
   const startYear = 2025
@@ -30,15 +41,13 @@ function getCurrentPhase(): number {
 
 const skills = [
   { icon: Ruler, label: "Projeto Arquitetônico", desc: "Plantas, cortes e fachadas" },
-  { icon: Compass, label: "Hidrossanitário", desc: "Projetos hidrossanitários" },
-  { icon: PenTool, label: "Design de Interiores", desc: "Concepção de espaços internos" },
-  { icon: Building2, label: "Licitações", desc: "Licitação de obras" },
 ]
 
 export function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null)
   const [isVisible, setIsVisible] = useState(false)
   const phase = getCurrentPhase()
+  const age = getAge()
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -125,7 +134,7 @@ export function AboutSection() {
                 </p>
               </div>
               <div className="border border-border p-5 flex flex-col justify-center">
-                <span className="font-mono text-3xl font-bold text-primary">19</span>
+                <span className="font-mono text-3xl font-bold text-primary">{age}</span>
                 <p className="font-mono text-[10px] text-muted-foreground tracking-wider uppercase mt-1">
                   Anos de Idade
                 </p>

@@ -40,7 +40,6 @@ const toolCategories: ToolCategory[] = [
       { name: "AutoCAD", level: 70, label: "Avançado" },
       { name: "SketchUp", level: 70, label: "Intermediário" },
       // { name: "Revit", level: 40, label: "Basico" },
-      { name: "Desenho Técnico", level: 70, label: "Intermediário" },
     ],
   },
   //{
