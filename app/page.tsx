@@ -21,11 +21,12 @@ import {
 // A fase da faculdade muda com a data: refaz a página uma vez por dia.
 export const revalidate = 86400
 
+// Em ordem de data, do mais antigo para o mais novo.
 const projetos = [
+  { nome: "TCC Cedup", ano: "2024", href: "#casa" },
   { nome: "Coworking Unesc", ano: "2025", href: "#coworking" },
   { nome: "Casa do Chef", ano: "2026", href: "#chef" },
   { nome: "Conjunto residencial", ano: "2026", href: "#conjunto" },
-  { nome: "Casa de três dormitórios", ano: "2024", href: "#casa" },
 ]
 
 const fora = { target: "_blank", rel: "noopener noreferrer" }
@@ -63,6 +64,26 @@ export default function Page() {
             ))}
           </ul>
         </nav>
+
+        <section className="faixa casa-faixa" id="casa" aria-labelledby="t-casa">
+          <h2 id="t-casa" className="surge">
+            TCC Cedup
+          </h2>
+          <p className="chamada">
+            No meu curso técnico em Edificações, a proposta era projetar uma casa de no máximo 100 m² com algum diferencial. O
+            meu foi uma demi-suíte.
+          </p>
+          <p className="texto">
+            Pensei numa família de quatro pessoas, com um quarto para cada filho. Escolhi a platibanda e, nos fundos, projetei uma
+            área de lazer com piscina, deck e churrasqueira, para a família passar tempo junta e receber os amigos. É de 2024, e
+            os desenhos foram feitos no AutoCAD.
+          </p>
+          <PlantaCasa nome="Planta da casa do TCC" arquivo="/projetos/casa/planta.webp" largura={1620} altura={1170} comodos={comodosCasa} />
+          <Desenhos titulo="Fachadas e cortes do TCC" lista={desenhosCasa} />
+          <a className="botao" href="/pdfs/tcc.pdf" {...fora}>
+            Abrir as 8 pranchas (PDF, 1 MB)
+          </a>
+        </section>
 
         <Passeio
           nome="Passeio pelo coworking"
@@ -212,26 +233,6 @@ export default function Page() {
           nota="Imagens do modelo em 3D."
           colorida
         />
-
-        <section className="faixa casa-faixa" id="casa" aria-labelledby="t-casa">
-          <h2 id="t-casa" className="surge">
-            Casa de três dormitórios
-          </h2>
-          <p className="chamada">
-            No meu curso técnico em Edificações, a proposta era projetar uma casa de no máximo 100 m² com algum diferencial. O
-            meu foi uma demi-suíte.
-          </p>
-          <p className="texto">
-            Pensei numa família de quatro pessoas, com um quarto para cada filho. Escolhi a platibanda e, nos fundos, projetei uma
-            área de lazer com piscina, deck e churrasqueira, para a família passar tempo junta e receber os amigos. É de 2024, e
-            os desenhos foram feitos no AutoCAD.
-          </p>
-          <PlantaCasa nome="Planta da casa" arquivo="/projetos/casa/planta.webp" largura={1620} altura={1170} comodos={comodosCasa} />
-          <Desenhos titulo="Fachadas e cortes da casa" lista={desenhosCasa} />
-          <a className="botao" href="/pdfs/tcc.pdf" {...fora}>
-            Abrir as 8 pranchas (PDF, 1 MB)
-          </a>
-        </section>
       </main>
 
       <section className="frase">
@@ -267,12 +268,22 @@ export default function Page() {
             </div>
           </li>
           <li>
-            <p className="quando">Desde fev. 2025</p>
+            <p className="quando">Fev. 2025 a ago. 2026</p>
             <div>
               <h3>Estágio na Construtora Nunes</h3>
               <p>
                 Licitações no Volare, organização de projetos técnicos e documentos de engenharia, e desenvolvimento de
                 projetos.
+              </p>
+            </div>
+          </li>
+          <li>
+            <p className="quando">Desde ago. 2026</p>
+            <div>
+              <h3>Sumo Design</h3>
+              <p>
+                Produção de maquetes arquitetônicas por impressão 3D: modelagem digital dos projetos, preparação dos arquivos para
+                impressão e trabalhos manuais de acabamento e montagem das peças.
               </p>
             </div>
           </li>
