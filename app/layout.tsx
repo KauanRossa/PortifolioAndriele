@@ -1,38 +1,33 @@
-import type { Metadata, Viewport } from 'next'
-import { Space_Grotesk, Space_Mono } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
-import './globals.css'
+import type { Metadata, Viewport } from "next"
+import { Space_Grotesk, Space_Mono } from "next/font/google"
+import { Analytics } from "@vercel/analytics/next"
+import "./globals.css"
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-sans",
-})
+const fonte = Space_Grotesk({ subsets: ["latin"], variable: "--fonte" })
+const medidas = Space_Mono({ subsets: ["latin"], weight: "400", variable: "--fonte-medidas" })
 
-const spaceMono = Space_Mono({
-  subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-mono",
-})
+const titulo = "Andriele Soares, Arquitetura e Urbanismo"
+const descricao = "Projetos de Andriele Soares, estudante de Arquitetura e Urbanismo na Unesc, em Criciúma."
 
 export const metadata: Metadata = {
-  title: 'Andriele Soares | Arquitetura & Urbanismo',
-  description: 'Portfólio de Andriele Soares Melo Ferreira - Estudante de Arquitetura e Urbanismo, Construtora Nunes',
+  metadataBase: new URL("https://andrielesoaresmelo.vercel.app"),
+  title: titulo,
+  description: descricao,
+  openGraph: {
+    title: titulo,
+    description: descricao,
+    type: "website",
+    locale: "pt_BR",
+    images: [{ url: "/projetos/coworking/capa.jpg", width: 1200, height: 630 }],
+  },
 }
 
-export const viewport: Viewport = {
-  themeColor: '#1a1815',
-  width: 'device-width',
-  initialScale: 1,
-}
+export const viewport: Viewport = { themeColor: "#0d0b09", width: "device-width", initialScale: 1 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR" className="scroll-smooth">
-      <body className={`${spaceGrotesk.variable} ${spaceMono.variable} font-sans antialiased`}>
+    <html lang="pt-BR" className={`${fonte.variable} ${medidas.variable}`}>
+      <body>
         {children}
         <Analytics />
       </body>
