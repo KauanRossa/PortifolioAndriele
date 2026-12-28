@@ -566,8 +566,13 @@ h1 span,
 }
 
 .mapa[data-colorida] img {
-  filter: invert(1) hue-rotate(180deg);
+  /* fundo branco, como na prancha */
+  filter: none;
   mix-blend-mode: normal;
+}
+.mapa[data-colorida] button[aria-pressed="true"]::before {
+  border-color: var(--fundo);
+  scale: 1.5;
 }
 
 /* Lista de projetos */
@@ -720,7 +725,8 @@ h1 span,
   filter: invert(1) sepia(0.35) contrast(1.15);
 }
 .comparador-caixa[data-colorida] img + img {
-  filter: invert(1) hue-rotate(180deg);
+  /* fundo branco, como na prancha */
+  filter: none;
 }
 .comparador-linha {
   position: absolute;
