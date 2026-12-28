@@ -278,7 +278,7 @@ export default function Page() {
           </li>
         </ul>
         <ul className="programas" aria-label="Programas que uso">
-          {["AutoCAD", "SketchUp", "Volare", "Excel", "Word", "PowerPoint"].map((p) => (
+          {["AutoCAD", "SketchUp", "Revit", "Volare", "Excel", "Word", "PowerPoint"].map((p) => (
             <li key={p}>{p}</li>
           ))}
         </ul>
